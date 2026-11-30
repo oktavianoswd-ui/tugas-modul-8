@@ -1,0 +1,133 @@
+    <!DOCTYPE html>
+    <html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Vian | Junior Web Developer</title>
+        <meta name="description" content="Portofolio Vian, siswa RPL yang sedang belajar membuat website dengan HTML, CSS, dan JavaScript.">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <header>
+            <nav>
+                <a class="logo" href="#home">Vian<span>.</span></a>
+
+                <button id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#skills">Skill</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                    <li>
+                        <button id="themeBtn" class="theme-btn" aria-label="Ganti tema terang/gelap">◐</button>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <section id="home" class="hero">
+                <div class="hero-text">
+                    <img src="me.jpeg" alt="Foto profil Vian" class="about-photo">
+                    <p class="small-text">Halo, saya</p>
+                    <h1>Vian</h1>
+                    <h2>Junior Web Developer</h2>
+                    <p>
+                        Saya sedang belajar membuat website dengan
+                        HTML, CSS, dan JavaScript.
+                    </p>
+
+                    <div class="hero-actions">
+                        <button id="helloBtn" class="main-btn">Say Hello 👋</button>
+                        <a href="#skills" class="ghost-btn">Lihat skill saya</a>
+                    </div>
+                </div>
+
+                <div class="code-window" aria-label="Ringkasan tentang Vian dalam bentuk kode">
+                    <div class="code-bar">
+                        <i></i><i></i><i></i>
+                        <span>vian.js</span>
+                    </div>
+    <pre><code><span class="c">// siswa RPL</span>
+    <span class="k">const</span> <span class="v">vian</span> = {
+    <span class="p">role</span>: <span class="s">"Junior Web Developer"</span>,
+    <span class="p">belajar</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>],
+    <span class="p">sedangDibuat</span>: <span class="s">"website pertamaku"</span>,
+    <span class="p">siapBelajar</span>: <span class="k">true</span>
+    };<span class="cursor"></span></code></pre>
+                </div>
+            </section>
+
+
+            <section id="about" class="section">
+                <p class="section-label">Tentang saya</p>
+                <h2>Siswa RPL yang suka membangun hal kecil dulu</h2>
+
+                <div class="about-box">
+                    <p>
+                        Saya siswa RPL yang sedang mempelajari pengembangan website.
+                        Saya tertarik dengan teknologi, pemrograman, dan desain
+                        website. Setiap project kecil saya anggap latihan untuk
+                        membuat yang lebih besar.
+                    </p>
+                </div>
+                <video src="perkenalan.mp4" controls autoplay muted loop></video>
+            </section>
+
+
+            <section id="skills" class="section">
+                <p class="section-label">Skill</p>
+                <h2>Yang sedang saya pelajari</h2>
+
+                <div class="skills" id="skillcontainer"></div>
+
+            <section id="contact" class="section contact">
+                <p class="section-label">Kontak</p>
+                <h2>Mari terhubung</h2>
+
+                <p>Tertarik dengan project saya? Kirim pesan lewat email.</p>
+
+                <form id="contactForm">
+                    <label for="message">pesan kamu</label>
+                    <textarea id="message" name="message" placeholder="Tulis pesanmu di sini..." required></textarea>
+                    <div id="charCount">0/200 karakter</div>
+                    <button type="submit">Kirim</button>
+                </form>
+
+                <!-- Ganti oktaviano.s.wd@gmail.com dengan email aslimu -->
+                <a id="contactBtn" class="main-btn" href="CURRICULUM VITAE.docx" download="">Download CV</a>
+                <a id="contactBtn" class="main-btn" href="mailto:oktaviano.s.wd@gmail.com">Hubungi saya</a>
+            </section>
+
+        </main>
+
+
+        <footer>
+            <p>© <span id="year">2026</span> Vian, Junior Web Developer</p>
+        </footer>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+        <script src="script.js"></script>
+
+    </body>
+    </html>
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        
+    </body>
+    </html>
